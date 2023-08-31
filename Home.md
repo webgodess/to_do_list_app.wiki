@@ -12,8 +12,14 @@ This Todo List app is a simple web application that helps users organise and man
 
 ### MVC Architecture Overview 
 
-There are 3 main components in this MVC architecture: the model , the controller and the view.
+ The MVC architecture  divides the application into three logical parts: the model, the view and the controller. 
 
+* The model is the central part of the pattern, it  manages the data, logic and rules of the application.
+ It receives user input from the controller. The user communicates with the data through the model.
+
+* The view represents the data visually, it generates the user interface.
+
+* The controller handles user input like button presses or user input and then passes the input to model. After receiving data from the model it processes it and then it takes all that information it sends it to the view and explains how to represent to the user. The model and the view do not communicate directly.
 
 Project Structure 
 
@@ -96,6 +102,10 @@ Explain how others can contribute to your project. Provide guidelines for submit
 11. Authors 
 
 List the contributors who have worked on the project. You can also provide contact information or links to their profiles. 
+
+Sources for the wiki :
+1. https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c11.
+2. https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller#Model
 
 12. License 
 
