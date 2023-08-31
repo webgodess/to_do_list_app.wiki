@@ -50,29 +50,29 @@ Some controller methods are defined such as :
 
 - editItemSave(id, title): This method saves the changes made during the editing process of a todo item. It takes the id and title of the edited item as parameters and interacts with the model to update the item's data as well as with the view to reflect the change.
 
-- editItemCancel(id) : This method cancels the editing of an item, it takes the id, reads it with the model and calls the editItemDone method in view.
+- `editItemCancel(id)` : This method cancels the editing of an item, it takes the id, reads it with the model and calls the editItemDone method in view.
 
-- _filter(force) : This method re-filters the to do items based on the active route and on the url hash. Optionally, force can be used to trigger a re-painting of todo items.
+- `_filter(force)`: This method re-filters the to do items based on the active route and on the url hash. Optionally, force can be used to trigger a re-painting of todo items.
 
-- removeItem(id): This method is used to remove an item from the list, it takes an id parameter which will allow it to find the item in the model using the model.read method and it then removes it from the view or the model.
+- `removeItem(id)`: This method is used to remove an item from the list, it takes an id parameter which will allow it to find the item in the model using the model.read method and it then removes it from the view or the model.
 
-- removeCompletedItems(): This method will remove all completed todo items from the model and re-filters the view to reflect the change.
+- `removeCompletedItems()`: This method will remove all completed todo items from the model and re-filters the view to reflect the change.
 
-- setView(locationHash): This method loads and initialises view, it takes the locationHash parameter and renders the view according to the route of the current page.
+- `setView(locationHash)`: This method loads and initialises view, it takes the locationHash parameter and renders the view according to the route of the current page.
 
-- showActive(): This method renders all the non completed todos by finding the todos that aren't completed in model and the view is rendered.
+- `showActive()`: This method renders all the non completed todos by finding the todos that aren't completed in model and the view is rendered.
 
-- showAll(): This method starts on load. It gets all items and displays them in the todo-list.
+- `showAll()`: This method starts on load. It gets all items and displays them in the todo-list.
 
-- showCompleted(): This method renders all the completed todos by finding todos that are completed in the model.
+- `showCompleted()`: This method renders all the completed todos by finding todos that are completed in the model.
 
-- toggleComplete(id, completed, silent): This method toggles the completed status of an item in the todo list and optionally can prevent the refiltering of the todo items.
+- `toggleComplete(id, completed, silent)`: This method toggles the completed status of an item in the todo list and optionally can prevent the refiltering of the todo items.
 
-- toggleAll(completed): This method toggles the completed status of all todo items.
+- `toggleAll(completed)`: This method toggles the completed status of all todo items.
 
-- _updateCount(): This method updates the user interface components according to the number of the remaining todos.
+- `_updateCount()`: This method updates the user interface components according to the number of the remaining todos.
 
-- _updateFilterState(currentPage): This method takes the currentPage parameter and updates the view according to the current page.
+- `_updateFilterState(currentPage)`: This method takes the currentPage parameter and updates the view according to the current page.
 
 ##### Interaction with the View
 
