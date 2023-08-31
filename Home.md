@@ -44,11 +44,11 @@ Some controller methods are defined such as :
 
 ###### Controller methods
 
-- addItem(title) This method adds a new item to the model and takes the title as a parameter.
+- `addItem(title)` This method adds a new item to the model and takes the title as a parameter.
 
-- editItem(id) This method triggers the item editing,it uses the id parameter of a todo by retrieving it in the model then reflects the change on the view.
+- `editItem(id)` This method triggers the item editing,it uses the id parameter of a todo by retrieving it in the model then reflects the change on the view.
 
-- editItemSave(id, title): This method saves the changes made during the editing process of a todo item. It takes the id and title of the edited item as parameters and interacts with the model to update the item's data as well as with the view to reflect the change.
+- `editItemSave(id, title)`: This method saves the changes made during the editing process of a todo item. It takes the id and title of the edited item as parameters and interacts with the model to update the item's data as well as with the view to reflect the change.
 
 - `editItemCancel(id)` : This method cancels the editing of an item, it takes the id, reads it with the model and calls the editItemDone method in view.
 
