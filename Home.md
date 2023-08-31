@@ -113,25 +113,62 @@ Creates a model class and hooks the storage which is a reference to the store js
 
 `read(query, callback)`: This method finds and returns a model in storage.  If no query is given it returns everything. If  a string or number is passed it'll look that up as the ID of the model to find. 
 
-
 * Update
+
+` update(id, data, callback)`: This method updates an item in the todo list; it takes 3 parameters, an id, data and a callback.It identifies the model to be update according to it's ID, the data to be updated and a callback to be fired when the update is complete.
 
 * Remove
 
+`remove(id, callback)`: This method removes an item from the todo list and from the storage. It takes 2 parameters, id and callback. The id is the id of the item to be removed and the callback is the callback to be fired when the removal is complete. 
+
 * RemoveAll
+
+`removeAll(callback)`: This method removes all the data from the storage. It takes a callback as a parameter, this callback is called when the storage has been wiped.
 
 * GetCount
 
+` getCount(callback)`: This method retrieves all the todos and returns the count of all the completed and active ones.
 
 
+5. Store.js 
 
-5. Store
+This file creates a client side storage object, a store class which takes a name and callback as parameters.
+The database data is saved with the browser's localStorage API. The storage class has 5 methods.
 
-6. template
+##### Store methods
 
-5. View 
+* `find(query, callback)`: This method  finds items based on a query given as a JS object.The method filters items by comparing properties specified in the query object and calls the provided callback function with the matching items.
 
-Describe the role of the View. Explain how it's responsible for presenting data to users, including UI elements and user interfaces. 
+* `findAll(callback)`: This method retrieves all data from the collection and the callback is fired once all data has been retrieved.
+
+* `save(updateData, callback, id)`: This method saves the given data to the DB. If no item exists it will create a new item, otherwise it'll simply update an existing item's properties.If an id is provided, the method updates the item with that ID. Otherwise, a new item is created. The callback function is called after the save operation.
+
+* ` remove(id, callback)`: This method removes an item from the Store based on its ID. The callback function is called after the removal.
+
+* `drop(callback)`: This method drops all storage and starts afresh. The callback function is called after dropping the data.
+
+6. template.js
+
+A class called template is set up in this file, it is a template for the todo list. This class has 3 methods.
+
+##### template methods
+
+* `show(data)`:  This method is responsible for generating the HTML representation of a list of to-do items. It iterates through the provided data array (which contains information about each to-do item) and replaces the placeholders in the defaultTemplate with actual data values. It also applies CSS classes based on whether the item is completed or not.
+
+* `itemCounter(activeTodos)`: This method displays a counter of how many to dos are left to complete. It generates a string that represents the item count message for active to-do items. It takes the number of active to-do items as a parameter and formats the message accordingly.
+
+* `clearCompletedButton(completedTodos)`: This method generates the label for the "Clear completed" button. It takes the number of completed to-do items as a parameter and returns the label if there are completed items, or an empty string if there are no completed items.
+
+5. View.js
+
+The View is responsible for presenting data to users, including UI elements and user interfaces. 
+The View class is defined in this file and contains methods for rendering the user interface and handling user interactions.
+
+* The Render Method: The render method is the main way the view updates the UI based on commands. It takes a viewCmd (a string representing the action to take) and a parameter (an object with data relevant to the command) as arguments. Depending on the viewCmd, the appropriate private helper method is invoked to update the UI accordingly.
+
+* Event Binding: The bind method is responsible for binding event listeners to various DOM elements. It takes an event (a string representing the event to bind) and a handler (a function to be executed when the event is triggered) as arguments. Different events, such as creating a new to-do, removing a to-do, toggling a to-do's status, and more, are bound to their respective DOM elements.
+
+
 
  
 
@@ -161,7 +198,9 @@ Explain how others can contribute to your project. Provide guidelines for submit
 
 ### Authors 
 
-List the contributors who have worked on the project. You can also provide contact information or links to their profiles. 
+* Created by Oscar Godson
+
+* Refactored by Christoph Burgmer
 
 Sources for the wiki :
 1. https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c11.
@@ -169,9 +208,7 @@ Sources for the wiki :
 
 ### License 
 
-Specify the license under which your project is released. Include any license text or a link to the full license details. 
-
-Remember, this is just a template. Customize each section to fit the specifics of your MVC project. Providing clear and concise information will make your wiki a valuable resource for users, contributors, and maintainers. 
+The code in the repository is released under the MIT License. The MIT License is a permissive open-source license that allows use, modifications, distribution, and sublicensing the code for both personal and commercial purposes, as long a the original copyright notice and permission notice are included in the copies or substantial portions of the software.
 
  
  
