@@ -1,105 +1,88 @@
 # Welcome to the to_do_list_app wiki!
 
 ## Project Name: Todo-list-app 
-
  
 
 ### Table of Contents 
 
 ### Introduction 
 
-This Todo List app is a simple web application that helps users organise and manage their tasks efficiently. It utilizes the Model-View-Controller (MVC) architectural pattern to maintain a separation of concerns, making the codebase modular,scalable and easy to maintain.
+This To-do List app is a simple web application that helps users organise and manage their tasks efficiently. It utilizes the Model-View-Controller (MVC) architectural pattern to maintain a separation of concerns, making the codebase modular,scalable and easy to maintain.
 
 ### MVC Architecture Overview 
 
  The MVC architecture  divides the application into three logical parts: the model, the view and the controller. 
 
 * The model is the central part of the pattern, it  manages the data, logic and rules of the application.
- It receives user input from the controller. The user communicates with the data through the model.
+ It receives user input from the Controller. The user communicates with the data through the Model.
 
 * The view represents the data visually, it generates the user interface.
 
-* The controller handles user input like button presses or user input and then passes the input to model. After receiving data from the model it processes it and then it takes all that information it sends it to the view and explains how to represent to the user. The model and the view do not communicate directly.
+* The controller handles user input like button presses or user input and then passes the input to model. It acts as an intermediary between the Model and the View. It processes user input, updates the Model accordingly, and updates the View to reflect changes. The Model and the View do not communicate directly.
 
-Project Structure 
+### Project Structure 
 
-Components 
+#### Components 
 
-Model 
+1. App.js
 
-View 
+It sets up a brand new Todo list. A Todo class is defined, the name parameter is then used to initialise various components of this app.
+A new instance of todo is set up with the name "todos-vanillajs". A set view function is defined depending on the url hash and is called in 2 instances: when the window loads and when the url hash changes.
 
-Controller 
+2. Controller.js
 
-Setup and Installation 
+As explained the controller acts as an intermediary between the Model and the View. It takes user input and updates the Model and View accordingly.
+Here in this file the controller class is defined and instantiated with 2 parameters view and model . Some controller methods are defined such as :
 
-Usage 
+###### Controller methods
+- addItem(title) This method adds a new item to the model and takes the title as a parameter.
 
-Features 
+- editItem(id) This method triggers the item editing,it uses the id parameter of a todo by retrieving it in the model then reflects the change on the view.
 
-Screenshots (if applicable) 
+-editItemSave(id, title): This method saves the changes made during the editing process of a todo item. It takes the id and title of the edited item as parameters and interacts with the model to update the item's data as well as with the view to reflect the change.
 
-Troubleshooting 
 
-Contributing 
+3. Helpers
 
-Authors 
-
-License 
-
-1. Introduction 
-
-Briefly introduce your project. Explain its purpose, goals, and the problem it aims to solve. 
-
-2. MVC Architecture Overview 
-
-Provide a concise explanation of the Model-View-Controller (MVC) architecture. Describe how it separates the application into three interconnected components to achieve modular and maintainable code. 
-
-3. Project Structure 
-
-Explain the structure of your project's directory and file layout. Mention key directories and files and their purposes. 
-
-4. Components 
-
-Explain the three main components of the MVC architecture in your project: 
-
-Model 
+4. Model 
 
 Describe the role of the Model. Explain how it handles data-related logic, interactions with the database, and any data processing. 
 
-View 
+5. Store
+
+6. template
+
+5. View 
 
 Describe the role of the View. Explain how it's responsible for presenting data to users, including UI elements and user interfaces. 
 
-Controller 
+ 
 
-Describe the role of the Controller. Explain how it acts as an intermediary between the Model and View, handling user input, making decisions, and updating the Model and View accordingly. 
-
-5. Setup and Installation 
+### Setup and Installation 
 
 Provide step-by-step instructions on how to set up and install your project. Include any dependencies, software prerequisites, and configuration steps. 
 
-6. Usage 
+### Usage 
 
 Explain how to use your project. Provide examples of common use cases and interactions. Include code snippets if necessary. 
 
-7. Features 
+### Features 
 
 List and describe the main features of your project. Highlight what sets your project apart and its unique selling points. 
 
-8. Screenshots (if applicable) 
+### Screenshots (if applicable) 
 
 Include screenshots or images that showcase your project's UI or its functionality. Visuals can help users understand your project better. 
 
-9. Troubleshooting 
+### Troubleshooting 
 
 List common issues users might encounter and provide solutions or workarounds. Include error messages and their meanings. 
 
-10. Contributing 
+### Contributing 
 
 Explain how others can contribute to your project. Provide guidelines for submitting bug reports, feature requests, or pull requests. 
 
-11. Authors 
+### Authors 
 
 List the contributors who have worked on the project. You can also provide contact information or links to their profiles. 
 
@@ -107,7 +90,7 @@ Sources for the wiki :
 1. https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c11.
 2. https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller#Model
 
-12. License 
+### License 
 
 Specify the license under which your project is released. Include any license text or a link to the full license details. 
 
