@@ -168,34 +168,6 @@ The View class is defined in this file and contains methods for rendering the us
 
 * Event Binding: The bind method is responsible for binding event listeners to various DOM elements. It takes an event (a string representing the event to bind) and a handler (a function to be executed when the event is triggered) as arguments. Different events, such as creating a new to-do, removing a to-do, toggling a to-do's status, and more, are bound to their respective DOM elements.
 
-
-
- 
-
-### Setup and Installation 
-
-Provide step-by-step instructions on how to set up and install your project. Include any dependencies, software prerequisites, and configuration steps. 
-
-### Usage 
-
-Explain how to use your project. Provide examples of common use cases and interactions. Include code snippets if necessary. 
-
-### Features 
-
-List and describe the main features of your project. Highlight what sets your project apart and its unique selling points. 
-
-### Screenshots (if applicable) 
-
-Include screenshots or images that showcase your project's UI or its functionality. Visuals can help users understand your project better. 
-
-### Troubleshooting 
-
-List common issues users might encounter and provide solutions or workarounds. Include error messages and their meanings. 
-
-### Contributing 
-
-Explain how others can contribute to your project. Provide guidelines for submitting bug reports, feature requests, or pull requests. 
-
 ### Authors 
 
 * Created by Oscar Godson
