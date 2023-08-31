@@ -88,7 +88,15 @@ In this method provided by the view instance the controller is allowed to associ
 
 This file is a utility file defining functions,variables and ways to interact with the DOM that are referenced in the rest of the files.
 
- window.qs & window.qsa = (selector, scope) : These allow for elements of the DOM to be selected by their css selectors. With qs the first element found is returned but with qsa a nodeList is returned.
+ - `.qs & .qsa = (selector, scope) `: These allow for elements of the DOM to be selected by their css selectors. With qs the first element found is returned while with qsa a nodeList is returned. The scope is optional but can be added for more precision.
+- `$on = (target, type, callback, useCapture)`: This is to add an event listener to a target, it takes as parameters the target, the type of event, the callback and an optional useCapture.
+
+- `.$delegate = (target, selector, type, handler)`: Attaches a handler to an event for all elements matching the selector based on a root element.
+
+- `.$parent = (element, tagName)`:  This  finds the closest parent element of the element that matches the provided tagName. 
+ 
+
+
 
 
 4. Model 
