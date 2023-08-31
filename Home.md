@@ -94,14 +94,36 @@ This file is a utility file defining functions,variables and ways to interact wi
 - `.$delegate = (target, selector, type, handler)`: Attaches a handler to an event for all elements matching the selector based on a root element.
 
 - `.$parent = (element, tagName)`:  This  finds the closest parent element of the element that matches the provided tagName. 
- 
+
+- `NodeList.prototype.forEach = Array.prototype.forEach;` This allows for looping on nodes by chaining, making it easier to loop over node collections.
+
+4. Model.js
+
+The Model handles data-related logic, interactions with the database, and any data processing. 
+
+Creates a model class and hooks the storage which is a reference to the store js file. % methods for interacting with the data are contained in this file.
+
+###### Model methods
+
+* Create
+
+`create(title, callback)`: This method creates a new todo model and takes two parameters, the title of the todo and a callback to fire. The new todo is saved under newItem and completed is set to false. It is then stored in the storage.
+
+* Read
+
+`read(query, callback)`: This method finds and returns a model in storage.  If no query is given it returns everything. If  a string or number is passed it'll look that up as the ID of the model to find. 
+
+
+* Update
+
+* Remove
+
+* RemoveAll
+
+* GetCount
 
 
 
-
-4. Model 
-
-Describe the role of the Model. Explain how it handles data-related logic, interactions with the database, and any data processing. 
 
 5. Store
 
