@@ -36,7 +36,7 @@ Here in this file the controller class is defined and instantiated with 2 parame
 
 - ` this.view`  is a reference to the view instance passed to the controller
 - ` this.model`  is a reference to the model instance passed to the controller
-- `this.view.bind` is a method provided by the view that helps establish the connections between user interactions and controller actions. 
+- `this.view.bind` is for event listeners. 
 
 
 
